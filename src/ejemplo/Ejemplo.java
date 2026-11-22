@@ -13,4 +13,6 @@ int lunes;
 String sema; 
 int aburrido; 
 int uno; 
+int dos; 
+int tres; 
 }
