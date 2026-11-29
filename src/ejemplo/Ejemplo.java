@@ -15,4 +15,6 @@ int aburrido;
 int uno; 
 int dos; 
 int tres; 
+int elecciones; 
+int c; 
 }
