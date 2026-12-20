@@ -19,4 +19,5 @@ int elecciones;
 int c; 
 int a; 
 String diciembre; 
+int navidad; 
 }
